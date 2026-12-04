@@ -11,7 +11,8 @@
 
 | Check             | Passed?       | What I read |
 |-------------------|---------------|-------------|
-| 1. Git and GitHub | Pending       |             |
+| 1. Git and GitHub | Yes           |Forked the repository, cloned it using GitHub Desktop, reviewed the NOTES.md diff, committed the change, created a tag and pushed to GitHub.|
+-----------------------------------------------------------
 | 2. Terminal       | Pending       |             |
 | 3. TypeScript     | Pending       |             |
 | 4. HTTP and JSON  | Pending       |             |
